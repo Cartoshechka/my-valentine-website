@@ -1,0 +1,23 @@
+.finalPage {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  text-align: center;
+  padding: 20px;
+
+  img {
+    width: 250px;
+    margin-bottom: 2rem;
+  }
+}
+
+.finalTitle {
+  font-family: var(--font-romantic), cursive;
+  color: #b5977d; // Мокко
+  font-size: clamp(2rem, 8vw, 3rem);
+  font-weight: 900;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.05);
+}

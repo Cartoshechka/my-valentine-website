@@ -1,0 +1,97 @@
+.main {
+  background-color: #fffef9;
+  min-height: 100vh;
+}
+
+.scrollContainer {
+  position: relative;
+}
+
+.stickyWrapper {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.complimentText {
+  font-family: var(--font-romantic), cursive; // Наш новый шрифт
+  font-size: clamp(
+    2rem,
+    8vw,
+    4rem
+  ); // Чуть увеличим, так как рукописные шрифты мельче
+  font-weight: 500;
+  color: #2c2c2c;
+  text-align: center;
+  width: 100%;
+  white-space: pre-line; // Позволяет делать переносы через \n
+  line-height: 1.2; // Добавил межстрочный интервал
+}
+
+.questionSection {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  padding: 40px 20px;
+  position: relative;
+  z-index: 10;
+}
+
+.mainGif {
+  width: 100%;
+  max-width: 200px; // На мобилках не больше 200px
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.questionTitle {
+  font-family: var(--font-romantic), cursive;
+  font-size: clamp(2rem, 6vw, 3rem); // Сделали крупнее
+  color: #2c2c2c;
+  margin-bottom: 30px;
+  text-align: center;
+  font-weight: 500; // Для Caveat 500-600 — идеальный вес
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.btnYes {
+  background: #c9a5a0; // Розово-коричневый
+  color: #2c2c2c;
+  border: none;
+  padding: 15px 35px; // Увеличили отступы
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 1.4rem; // Базовый размер стал больше
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 4px 10px rgba(201, 165, 160, 0.3);
+}
+
+.btnNo {
+  background: #b5977d; // Мокко
+  color: #fffef9; // Текст на темной кнопке сделаем светлым для контраста
+  border: none;
+  padding: 15px 30px; // Увеличили отступы
+  border-radius: 12px;
+  font-size: 1.2rem; // Увеличили текст
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 4px 10px rgba(181, 151, 125, 0.2);
+}

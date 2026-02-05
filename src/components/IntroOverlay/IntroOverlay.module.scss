@@ -1,0 +1,45 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  text-align: center;
+
+  h1.typingText {
+    font-family: var(--font-romantic), cursive;
+    color: #b5977d;
+    margin-bottom: 2rem;
+    font-size: clamp(1.5rem, 5vw, 2.5rem);
+    display: block; // Возвращаем обычный тип отображения
+    white-space: pre-wrap; // Сохраняем пробелы и переносы
+
+    span {
+      display: inline-block;
+    }
+  }
+}
+
+.startBtn {
+  background: #c9a5a0; // Розово-коричневый
+  color: #2c2c2c;
+  border: none;
+  padding: 18px 50px; // Сделали кнопку больше
+  border-radius: 50px;
+  font-size: 1.5rem; // Увеличили текст
+  font-family: var(--font-romantic), cursive;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(201, 165, 160, 0.4);
+  transition: transform 0.2s;
+
+  &:hover {
+    transform: scale(1.05);
+  }
+
+  &:active {
+    transform: scale(0.95);
+  }
+}
